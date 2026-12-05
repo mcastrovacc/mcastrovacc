@@ -1,4 +1,4 @@
-HSoy Mara Castro, licenciada en Administración con una diplomatura en Data Science. Vengo de la consultoría, la educación y la gestión (finanzas y operaciones), y hoy aprendo IA en público para ayudar a emprendimientos y pymes a ordenar sus procesos, sistemas y operaciones.
+Soy Mara Castro, licenciada en Administración con una diplomatura en Data Science. Vengo de la consultoría, la educación y la gestión (finanzas y operaciones), y hoy aprendo IA en público para ayudar a emprendimientos y pymes a ordenar sus procesos, sistemas y operaciones.
 
 Acá vas a encontrar:
 • Tutoriales prácticos de IA y automatización para negocios
