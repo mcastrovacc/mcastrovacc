@@ -1,9 +1,10 @@
-Hello, I'm Mara🙋🏻‍♀️! Argentine - Spanish Business Administrator with more than 10 years of experience in management. Currently dedicated to Business Data Analysis, studying Data Analytics & Data Science.
+HSoy Mara Castro, licenciada en Administración con una diplomatura en Data Science. Vengo de la consultoría, la educación y la gestión (finanzas y operaciones), y hoy aprendo IA en público para ayudar a emprendimientos y pymes a ordenar sus procesos, sistemas y operaciones.
 
-Management of the following tools: Excel, Tableau, Looker, Figma, Miro, Asana, Trello, Clickup, Monday, Airtable, Ms. Project. With knowledge of SQL, R and Python.
+Acá vas a encontrar:
+• Tutoriales prácticos de IA y automatización para negocios
+• Mi diario “IA OS”: lo que pruebo, lo que falla y lo que aprendo
+• Plantillas y recursos para ordenar tu operación
 
-Passionate about continuous learning, education and the IT world. Great interpersonal qualities for teamwork, communication and adaptation to change. 🌟
+Pruebo yo primero y te enseño lo que funciona, con control humano en cada paso.
 
-📫 Email me at: mcastrovacc@gmail.com
-
-Connect with me: https://www.linkedin.com/in/mara-castro-vacc/
+Contacto: mara.sistemasia@gmail.com
